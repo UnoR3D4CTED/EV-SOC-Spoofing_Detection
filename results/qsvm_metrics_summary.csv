@@ -1,0 +1,3 @@
+Scenario,Model,Selected_Features,Accuracy,Precision,Recall,F1_Score,ROC_AUC,FPR,Train_Time_s,Inference_Time_s
+Scenario A (Moderate),QSVM (4-Qubit ZZ),"SOC_%, CellVoltage_V, PackVoltage_V, SOC_CellVoltage_Ratio",0.82,0.3333333333333333,0.2,0.25,0.7113725490196079,0.07058823529411765,162.1053247920063,78.10078599999542
+Scenario B (Aggressive),QSVM (4-Qubit ZZ),"SOC_%, CellVoltage_V, PackVoltage_V, SOC_CellVoltage_Ratio",0.95,1.0,0.6666666666666666,0.8,0.9850980392156863,0.0,161.75033654199797,79.68983612500597

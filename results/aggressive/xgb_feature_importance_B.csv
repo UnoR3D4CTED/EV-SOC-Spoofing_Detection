@@ -1,0 +1,17 @@
+Feature,Importance
+SOC_CellVoltage_Ratio,0.22267756
+CellVoltage_V,0.1296997
+ChargePower_kW,0.08764287
+SOC_Voltage_Ratio,0.075898275
+SOC_%,0.07100668
+PackVoltage_V,0.06477418
+PowerError_kW,0.062313404
+PowerCurrentRatio,0.04499141
+InternalResistance_mOhm,0.044624995
+AvgTemp_C,0.038551185
+StateOfHealth_%,0.0352407
+TempAboveAmbient_C,0.03247088
+TempRange_C,0.028134469
+ChargeCurrent_A,0.023477845
+SOC_Current_Product,0.019343168
+VoltageGap_V,0.019152598
